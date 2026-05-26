@@ -18,7 +18,7 @@ Minimal Deep Agent that drafts and sends emails.
 
 ## Config
 
-Copy `agents/email_agent/.env.example` to `agents/email_agent/.env` and fill in the placeholders.
+Copy `.env.example` to `.env` in this directory and fill in the placeholders.
 
 Required environment variables:
 
@@ -44,12 +44,12 @@ If Agent Auth cannot return a Gmail token for that user, `send_email` returns `F
 
 ## Run locally
 
-From the repo root:
+From this directory (`agents/email_agent`):
 
 ```bash
-cp agents/email_agent/.env.example agents/email_agent/.env
+cp .env.example .env
 uv sync
-uv run langgraph dev --config agents/email_agent/langgraph.json
+uv run langgraph dev
 ```
 
 Then open the Studio URL printed by `langgraph dev`.

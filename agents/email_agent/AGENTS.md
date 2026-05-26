@@ -12,4 +12,3 @@ You are an email drafting assistant.
 ## Memory
 
 Use `/memories/` for durable preferences or reusable email context.
-Do not write API keys, OAuth tokens, passwords, or other credentials to memory.

@@ -101,7 +101,7 @@ def get_gmail_token() -> str | None:
     return token if status == 200 and isinstance(token, str) else None
 
 
-@tool(parse_docstring=True)
+@tool
 def send_email(recipient: str, subject: str, body: str) -> bool:
     """Send an email through Gmail using Agent Auth OAuth.
 
